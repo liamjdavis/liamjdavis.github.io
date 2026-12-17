@@ -35,6 +35,9 @@ ninja.data = [{
           section: "News",},{id: "news-we-have-a-new-preprint-did-the-llm-answer-the-question-a-semantic-reconstruction-game-for-jailbreak-evaluation-co-authored-with-romain-emil-popescu-and-suman-jana",
           title: 'We have a new preprint Did the LLM Answer the Question? A Semantic...',
           description: "",
+          section: "News",},{id: "news-i-won-the-2027-cra-outstanding-undergraduate-researcher-award",
+          title: 'I won the 2027 CRA Outstanding Undergraduate Researcher Award.',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
