@@ -53,6 +53,12 @@ cv:
         start_date: 2026-05
         end_date: 2026-08
 
+    Honors and Awards:
+      - title: CRA Outstanding Undergraduate Researcher Award
+        awarder: Computing Research Association
+        url: https://cra.org/crae/awards/cra-outstanding-undergraduate-researchers/
+        date: 2027
+
     Publications:
       - title: "Did the LLM Answer the Question? A Semantic Reconstruction Game for Jailbreak Evaluation"
         authors:
